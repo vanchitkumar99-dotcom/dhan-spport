@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DHAN PAY AGENT | Join on Telegram</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            background-color: #0b0f14;
+        }
+        /* Subtle outer glow for the circular DhanPay logo */
+        .logo-glow {
+            box-shadow: 0 0 28px rgba(249, 115, 22, 0.35), 0 0 10px rgba(251, 146, 60, 0.25);
+        }
+        /* Subtle blue glow for the Telegram button */
+        .telegram-btn {
+            background-color: #28a8e9;
+            box-shadow: 0 8px 25px rgba(40, 168, 233, 0.35);
+            transition: all 0.25s ease;
+        }
+        .telegram-btn:hover {
+            background-color: #1e96d4;
+            box-shadow: 0 10px 32px rgba(40, 168, 233, 0.5);
+            transform: translateY(-2px);
+        }
+        .telegram-btn:active {
+            transform: translateY(0) scale(0.98);
+        }
+        /* Card shadow */
+        .card-container {
+            background-color: #141a21;
+            border: 1px solid #232c36;
+            border-radius: 20px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+        }
+    </style>
+</head>
+<body class="min-h-screen w-full flex items-center justify-center p-4 antialiased text-white">
+
+    <!-- Main Centered Card -->
+    <main class="card-container w-full max-w-[400px] px-7 py-10 sm:px-9 sm:py-12 text-center flex flex-col items-center">
+        
+        <!-- Circular Glowing DhanPay Logo (Inline SVG) -->
+        <div class="w-28 h-28 rounded-full logo-glow mb-7 flex items-center justify-center overflow-hidden bg-black">
+            <svg viewBox="0 0 160 160" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DhanPay Logo">
+                <defs>
+                    <!-- Orange/Gold Ring Gradient -->
+                    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#fde047" />
+                        <stop offset="45%" stop-color="#f97316" />
+                        <stop offset="100%" stop-color="#c2410c" />
+                    </linearGradient>
+                    <!-- Inner Dark Background Radial Gradient -->
+                    <radialGradient id="bgGrad" cx="50%" cy="40%" r="60%">
+                        <stop offset="0%" stop-color="#2b1408" />
+                        <stop offset="100%" stop-color="#050505" />
+                    </radialGradient>
+                    <!-- Gold Text / Icon Gradient -->
+                    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#fef08a" />
+                        <stop offset="50%" stop-color="#f59e0b" />
+                        <stop offset="100%" stop-color="#ea580c" />
+                    </linearGradient>
+                </defs>
+
+                <!-- Dark Circle Background -->
+                <circle cx="80" cy="80" r="74" fill="url(#bgGrad)" />
+                
+                <!-- Outer Glowing Orange/Gold Border Rings -->
+                <circle cx="80" cy="80" r="74" fill="none" stroke="url(#ringGrad)" stroke-width="5" />
+                <circle cx="80" cy="80" r="69" fill="none" stroke="#f97316" stroke-width="1" opacity="0.5" />
+
+                <!-- Speed Lines on Left -->
+                <rect x="31" y="45" width="22" height="5.5" rx="2.75" fill="url(#goldGrad)" />
+                <rect x="24" y="57" width="26" height="5.5" rx="2.75" fill="url(#goldGrad)" />
+                <rect x="34" y="69" width="16" height="5.5" rx="2.75" fill="url(#goldGrad)" />
+
+                <!-- Stylized Bold 'D' Shape -->
+                <path d="M56 38 H84 C108 38 118 51 114 67 C110 83 96 92 75 92 H48 Z" fill="url(#goldGrad)" />
+                <!-- Inner Dark Cutout for 'D' -->
+                <path d="M68 49 H82 C95 49 101 55 99 66 C97 76 89 81 76 81 H63 Z" fill="#180a03" />
+
+                <!-- White Rupee Symbol (₹) inside the 'D' -->
+                <text x="80" y="74" text-anchor="middle" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-weight="800" font-size="29">₹</text>
+
+                <!-- DhanPay Brand Text -->
+                <text x="80" y="121" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-weight="800" font-size="24" letter-spacing="-0.5">
+                    <tspan fill="#ffffff">Dhan</tspan><tspan fill="#fb923c">Pay</tspan>
+                </text>
+            </svg>
+        </div>
+
+        <!-- Heading -->
+        <h1 class="text-[24px] sm:text-[26px] font-extrabold tracking-wide uppercase text-white mb-4">
+            DHAN PAY AGENT
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="text-[15px] leading-relaxed text-[#9ca3af] max-w-[290px] mb-8">
+            Join our community on Telegram and get every update delivered straight to your phone.
+        </p>
+
+        <!-- Full-Width Telegram CTA Button -->
+        <a 
+            href="https://t.me/Panal_work_Dhanapy?text=Hello%20I%20am%20interested%20in%20panel%20work"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="telegram-btn w-full py-3.5 px-6 rounded-xl flex items-center justify-center gap-2.5 text-white font-semibold text-[16px] cursor-pointer no-underline"
+        >
+            <!-- White Telegram Paper-Plane SVG Icon -->
+            <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+            </svg>
+            <span>Chat on Telegram</span>
+        </a>
+
+        <!-- Small Muted Helper Text -->
+        <p class="text-[13px] text-[#6b7280] mt-3.5 mb-7">
+            Opens in the Telegram app
+        </p>
+
+        <!-- Horizontal Divider Line -->
+        <hr class="w-full border-t border-[#232c36] mb-5">
+
+        <!-- Footer Text -->
+        <footer class="text-[13px] text-[#9ca3af]">
+            Ads managed by: <span class="font-bold text-white tracking-wide">6399903136</span>
+        </footer>
+
+    </main>
+
+</body>
+</html>
